@@ -94,7 +94,7 @@
 
         <!-- logging begin -->
         <slf4j.version>1.7.25</slf4j.version>
-        <log4j2.version>2.25.4</log4j2.version>
+        <log4j2.version>2.25.5</log4j2.version>
         <log4j2.disruptor.version>3.4.2</log4j2.disruptor.version>
         <!-- logging end -->
 
