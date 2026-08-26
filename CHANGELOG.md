@@ -37,6 +37,7 @@ All notable changes to this project will be documented in this file.
 - Preserve existing runtime behavior by keeping secure checks opt-in
 - Include current workspace launch configuration change in .vscode/launch.json
 - Merge branch 'appmod/java-upgrade-20260701082335' into 6.0.x
+- release v5.6.11
 
 ## [5.6.10] - 2020-03-06
 ### Changed
@@ -115,23 +116,6 @@ All notable changes to this project will be documented in this file.
 
 ## [5.5.3-R2] - 2018-05-05
 ### Changed
-- 新建5.5.1版本
-- 5.5.1: 删除不必要的模块
-- 5.5.1: 增加cpu亲和性
-- 5.5.1: 预备给线程池做cpu亲和性
-- 5.5.1: 去掉gpg签名
-- 5.5.1: 统一版本号
-- 5.5.1: 规范代码
-- 5.5.1: 删除all模块
-- 5.5.1: 发布正式版本
-- 5.5.1: 测试dubbo参数
-- 5.5.1: 调整maven仓库配置信息
-- 5.5.1: 调整maven仓库配置信息
-- 5.5.2: 设置snapshot版本
-- 5.5.2: 修订部分javadoc的描述内容
-- 5.5.2: 升级版本号到5.5.2
-- 5.5.2: 升级版本号到5.5.2
-- 5.5.2: 增加release属性文件
 - 5.5.2: 增加release属性文件
 - 5.5.3: 增加release属性文件
 - 5.5.3: 增加release属性文件
@@ -143,22 +127,14 @@ All notable changes to this project will be documented in this file.
 - 5.5.3-R0: 增加release属性文件
 - 5.5.3-R2: 修复javadoc验证
 
-## [5.5.0] - 2018-04-19
+## [5.5.2-1] - 2018-05-02
 ### Changed
 
 ## [5.5.2-2] - 2018-05-02
 ### Changed
-- 5.5.2: 增加release属性文件
-
-## [5.5.2-1] - 2018-05-02
-### Changed
 
 ## [5.5.3-R1] - 2018-05-05
 ### Changed
-- 新版本5.5.0, 简化优化类库
-- 5.5.0: 调整包路径
-- 5.5.0: 调整包路径
-- 5.5.0: 调整URL短链接类名及方法
 - 新建5.5.1版本
 - 5.5.1: 删除不必要的模块
 - 5.5.1: 增加cpu亲和性
@@ -185,6 +161,13 @@ All notable changes to this project will be documented in this file.
 - 5.5.3: 增加release属性文件
 - 5.5.3: 增加release属性文件
 - 5.5.3-R0: 增加release属性文件
+
+## [5.5.0] - 2018-04-19
+### Changed
+- 新版本5.5.0, 简化优化类库
+- 5.5.0: 调整包路径
+- 5.5.0: 调整包路径
+- 5.5.0: 调整URL短链接类名及方法
 
 ## [5.4.0] - 2018-04-10
 ### Changed
@@ -680,11 +663,11 @@ All notable changes to this project will be documented in this file.
 [5.5.2]: https://gitee.com/quant1x/hotwheel.git/compare/v5.5.1...v5.5.2
 [5.5.1]: https://gitee.com/quant1x/hotwheel.git/compare/v5.5.3-release...v5.5.1
 [5.5.3-release]: https://gitee.com/quant1x/hotwheel.git/compare/v5.5.3-R2...v5.5.3-release
-[5.5.3-R2]: https://gitee.com/quant1x/hotwheel.git/compare/v5.5.0...v5.5.3-R2
-[5.5.0]: https://gitee.com/quant1x/hotwheel.git/compare/v5.5.2-2...v5.5.0
-[5.5.2-2]: https://gitee.com/quant1x/hotwheel.git/compare/v5.5.2-1...v5.5.2-2
-[5.5.2-1]: https://gitee.com/quant1x/hotwheel.git/compare/v5.5.3-R1...v5.5.2-1
-[5.5.3-R1]: https://gitee.com/quant1x/hotwheel.git/compare/v5.4.0...v5.5.3-R1
+[5.5.3-R2]: https://gitee.com/quant1x/hotwheel.git/compare/v5.5.2-1...v5.5.3-R2
+[5.5.2-1]: https://gitee.com/quant1x/hotwheel.git/compare/v5.5.2-2...v5.5.2-1
+[5.5.2-2]: https://gitee.com/quant1x/hotwheel.git/compare/v5.5.3-R1...v5.5.2-2
+[5.5.3-R1]: https://gitee.com/quant1x/hotwheel.git/compare/v5.5.0...v5.5.3-R1
+[5.5.0]: https://gitee.com/quant1x/hotwheel.git/compare/v5.4.0...v5.5.0
 [5.4.0]: https://gitee.com/quant1x/hotwheel.git/compare/v5.3.25...v5.4.0
 [5.3.25]: https://gitee.com/quant1x/hotwheel.git/compare/v5.3.21...v5.3.25
 [5.3.21]: https://gitee.com/quant1x/hotwheel.git/compare/v5.3.16...v5.3.21
