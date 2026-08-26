@@ -3,6 +3,11 @@ All notable changes to this project will be documented in this file.
 
 ## [Unreleased]
 
+## [5.6.12] - 2026-08-26
+### Changed
+- 重建changelog
+- release version 5.6.12
+
 ## [5.6.11] - 2026-07-01
 ### Changed
 - 修改版本号
@@ -653,7 +658,8 @@ All notable changes to this project will be documented in this file.
 - Merge branch 'v2.0.2'
 
 
-[Unreleased]: https://gitee.com/quant1x/hotwheel.git/compare/v5.6.11...HEAD
+[Unreleased]: https://gitee.com/quant1x/hotwheel.git/compare/v5.6.12...HEAD
+[5.6.12]: https://gitee.com/quant1x/hotwheel.git/compare/v5.6.11...v5.6.12
 [5.6.11]: https://gitee.com/quant1x/hotwheel.git/compare/v5.6.10...v5.6.11
 [5.6.10]: https://gitee.com/quant1x/hotwheel.git/compare/v5.6.2...v5.6.10
 [5.6.2]: https://gitee.com/quant1x/hotwheel.git/compare/v5.6.1...v5.6.2
